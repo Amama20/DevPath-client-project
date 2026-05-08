@@ -1,0 +1,7 @@
+.admin_header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(to right, #1e3a8a, #2563eb);
+  padding: 1rem 2rem;
+}

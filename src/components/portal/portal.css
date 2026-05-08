@@ -1,0 +1,145 @@
+.user_portal_main {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding-top: 2rem;
+}
+
+.portal_item {
+  border: 1px solid #ccc;
+  padding: 1rem;
+  box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.3);
+  border-radius: 6px;
+}
+
+.portal_item_header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 0.6rem;
+}
+
+.portal_item_tag {
+  display: inline-block;
+  font-weight: 700;
+  color: #333;
+  letter-spacing: 1px;
+  text-transform: capitalize;
+}
+
+.portal_item_svg {
+  font-size: 1.1rem;
+}
+
+.portal_payment_item {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  width: 100%;
+  padding: 0.2rem;
+}
+.portal_payment_item span {
+  text-align: center;
+  display: inline-block;
+  width: 100%;
+}
+.portal_payment_item span:nth-child(3) {
+  font-weight: 600;
+}
+.portal_payment_item span:nth-child(1) {
+  font-size: 14px;
+}
+
+.portal_items_item {
+  display: flex;
+  width: 100%;
+  gap: 0.6rem;
+}
+.portal_course_item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 0.6rem;
+  margin-bottom: 1rem;
+}
+
+.portal_course_item_item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.portal_course_item_item svg {
+  color: gray;
+  font-size: 1.4rem;
+}
+
+.portal_course_item > span {
+  font-weight: 600;
+  color: black;
+  display: inline-block;
+}
+
+.attendance_container {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.portal_attendance_info {
+  flex: 1;
+}
+
+.portal_addendance_item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  border-bottom: 1px solid #ccc;
+  padding: 0.2rem 0;
+}
+
+.class_link_box {
+  background-color: #eaeaea;
+  padding: 0.2rem 0.6rem;
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+}
+
+.class_link {
+  flex: 1;
+}
+
+.attendance_header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.4rem;
+}
+
+.single_video_box {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #ccc;
+  box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.2);
+  padding: 0.2rem 0.4rem;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+}
+.video_date {
+  font-size: 14px;
+  color: gray;
+}
+
+.video_box_play {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 0.2rem;
+}
+.video_box_play svg {
+  color: brown;
+  font-size: 1.2rem;
+}
